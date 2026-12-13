@@ -2,6 +2,8 @@
 
 A Claude Code plugin that shows the images you paste into the prompt as small previews above the prompt box, so you can check what you're about to send.
 
+![A pasted screenshot of the Google homepage previewed above the Claude Code prompt, labelled #5 2212x883](docs/screenshot.png)
+
 Each preview is labelled with its image number and size in pixels. Up to four are shown at a time, and a preview disappears when you delete its `[Image #n]` tag.
 
 ## Requirements
